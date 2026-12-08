@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="wheatherapp.css">
+
+</head>
+<body>
+  <main class="card">
+    <h1>Weather</h1>
+
+    <form class="search" id="searchForm">
+      <input id="cityInput" type="text" placeholder="Enter a city" required />
+      <button type="submit">Search</button>
+    </form>
+
+    <button id="favoriteCityButton" type="button" hidden>
+      Load favorite city
+    </button>
+
+    <p id="message" role="status">Enter a city to see the weather.</p>
+
+    <section id="weather" aria-live="polite">
+      <div class="icon" id="icon"></div>
+      <h2 id="cityName"></h2>
+      <button id="favoriteButton" type="button">☆ Add to favorites</button>
+
+      <p class="temperature"><span id="temperature"></span>°C</p>
+      <p class="description" id="description"></p>
+
+      <div class="details">
+        <div>
+          <p>Feels like</p>
+          <strong><span id="feelsLike"></span>°C</strong>
+        </div>
+        <div>
+          <p>Wind</p>
+          <strong><span id="wind"></span> km/h</strong>
+        </div>
+      </div>
+    </section>
+  </main>
+<script src="weatherapp.js"></script>
+</body>
+</html>

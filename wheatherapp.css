@@ -1,0 +1,109 @@
+*{
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+      color: #fff;
+      background: linear-gradient(135deg, #4facfe, #2457c5);
+    }
+
+    .card {
+      width: min(100%, 380px);
+      padding: 28px;
+      border: 1px solid #ffffff40;
+      border-radius: 22px;
+      background: #ffffff20;
+      box-shadow: 0 16px 40px #102c5a40;
+      text-align: center;
+      backdrop-filter: blur(12px);
+    }
+
+    h1 {
+      margin: 0 0 22px;
+    }
+
+    .search {
+      display: flex;
+      gap: 8px;
+    }
+
+    input,
+    button {
+      padding: 12px;
+      border: 0;
+      border-radius: 10px;
+      font: inherit;
+    }
+
+    input {
+      min-width: 0;
+      flex: 1;
+    }
+
+    button {
+      color: #2457c5;
+      background: #fff;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background: #eaf3ff;
+    }
+
+    #message {
+      min-height: 22px;
+      margin: 16px 0 0;
+    }
+
+    #weather {
+      display: none;
+    }
+
+    #favoriteButton {
+      margin: 4px 0 12px;
+    }
+
+    .icon {
+      margin: 18px 0 4px;
+      font-size: 64px;
+    }
+
+    .temperature {
+      margin: 0;
+      font-size: 52px;
+    }
+
+    .description {
+      margin: 8px 0 20px;
+      font-size: 18px;
+      text-transform: capitalize;
+    }
+
+    .details {
+      display: flex;
+      justify-content: space-around;
+      padding-top: 16px;
+      border-top: 1px solid #ffffff55;
+    }
+
+    .details p {
+      margin: 6px 0;
+    }
+
+    #favoriteCityButton {
+      margin-top: 12px;
+      color: #fff;
+      background: #ffffff30;
+      border: 1px solid #ffffff70;
+    }
+
+    #favoriteCityButton:hover {
+      background: #ffffff45;
+    }
